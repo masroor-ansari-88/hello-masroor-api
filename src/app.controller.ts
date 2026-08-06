@@ -8,7 +8,7 @@ export class AppController {
   @Get()
   getHello() {
     return {
-      message: 'Hello Masroor',
+      message: 'Hello Masroor Ansari',
       status: 'success',
       version: '1.0.0'
     }
